@@ -5,15 +5,15 @@ import pytest
 
 from conftest import CODE_DIR, listing_source
 
-CH26 = CODE_DIR / "ch26"
+CH24 = CODE_DIR / "ch24"
 
 
 def load_json(name):
-    return json.loads((CH26 / name).read_text(encoding="utf-8"))
+    return json.loads((CH24 / name).read_text(encoding="utf-8"))
 
 
 def run_strip(history):
-    exec(compile(listing_source("ch26/strip_thinking_bug.py"), "strip_thinking_bug.py", "exec"),
+    exec(compile(listing_source("ch24/strip_thinking_bug.py"), "strip_thinking_bug.py", "exec"),
          {"history": history})
     return history
 

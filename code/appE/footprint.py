@@ -5,7 +5,7 @@
 
 For every process in the tree it reads three numbers with psutil: working set, private bytes (commit)
 and unique set size (USS). It sums each across the tree and by process group. Sum USS, not working sets:
-a working-set sum counts every shared DLL page once per process (Chapter 39).
+a working-set sum counts every shared DLL page once per process (Chapter 32).
 
 A launched run waits `--idle-s` seconds, samples at one third and at the end of that wait, and reports the
 second sample. "Cold" here is process-cold, not boot-cold: the file cache is not emptied.

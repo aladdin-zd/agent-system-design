@@ -29,7 +29,7 @@ class FakeBroker:
 
 @pytest.fixture(scope="module")
 def listing():
-    return load_listing("ch27/ephemeral_subagent.py")
+    return load_listing("ch25/ephemeral_subagent.py")
 
 
 def run(listing, broker, prompt="where is TOL?", path="src/rules"):
@@ -95,12 +95,12 @@ def test_broker_error_propagates(listing):
         run(listing, Bad())
 
 
-# ---- ch27/dag_state.sql -------------------------------------------------------------
+# ---- ch25/dag_state.sql -------------------------------------------------------------
 
 @pytest.fixture
 def db():
     conn = sqlite3.connect(":memory:")
-    conn.executescript(listing_source("ch27/dag_state.sql"))
+    conn.executescript(listing_source("ch25/dag_state.sql"))
     yield conn
     conn.close()
 

@@ -5,7 +5,7 @@ from conftest import load_listing
 
 @pytest.fixture(scope="module")
 def effort():
-    return load_listing("ch33/budget_manager.py").determine_thinking_effort
+    return load_listing("ch29/budget_manager.py").determine_thinking_effort
 
 
 @pytest.mark.parametrize("task, expected", [

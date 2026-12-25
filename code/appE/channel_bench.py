@@ -5,7 +5,7 @@
                                                    # your transport, e.g. an httpx transport over a named pipe
 
 The direct run needs only `anthropic`, `httpx` and this folder. For the pipe column of Table E-4, pass the
-`httpx.BaseTransport` class that carries requests to your broker (Chapters 6 and 26) and run this script
+`httpx.BaseTransport` class that carries requests to your broker (Chapters 6 and 24) and run this script
 inside the sandbox; the broker must forward to the URL printed by `fake_upstream.py`.
 
 Output: one JSON object with the same measures as Table E-4. Times are milliseconds.

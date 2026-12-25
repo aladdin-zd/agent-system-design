@@ -26,7 +26,7 @@ def pkg(monkeypatch):
     domain.ToolCall = ToolCall
     monkeypatch.setitem(sys.modules, PKG, root)
     monkeypatch.setitem(sys.modules, PKG + ".domain", domain)
-    message = load_listing("ch25/message.py", name=PKG + ".message", package=PKG)
+    message = load_listing("ch23/message.py", name=PKG + ".message", package=PKG)
     monkeypatch.setitem(sys.modules, PKG + ".message", message)
     return types.SimpleNamespace(ToolCall=ToolCall, message=message)
 
@@ -63,7 +63,7 @@ def test_equality_distinguishes_provider_raw(pkg):
 @pytest.fixture
 def port(pkg):
     pytest.importorskip("httpx", reason="httpx is not installed")
-    return load_listing("ch25/model_port.py", name=PKG + ".model_port", package=PKG)
+    return load_listing("ch23/model_port.py", name=PKG + ".model_port", package=PKG)
 
 
 def test_stream_event_fields(port):

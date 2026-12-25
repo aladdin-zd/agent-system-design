@@ -11,7 +11,7 @@ from conftest import load_listing
 
 @pytest.fixture(scope="module")
 def mod():
-    return load_listing("ch38/sandboxed_eval_runner.py")
+    return load_listing("ch31/sandboxed_eval_runner.py")
 
 
 @pytest.fixture

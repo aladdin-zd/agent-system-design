@@ -15,7 +15,7 @@ The code is under the MIT License (`LICENSE`). The license does not cover the te
 
 Everything below runs on Windows 10 or 11 with Python 3.12. The tests do not edit the listing files.
 
-Last full run, 25 December 2026, Windows 10 Pro: `python -m pytest` 233 passed.
+Last full run, 25 December 2026, Windows 10 Pro: `python -m pytest` 231 passed.
 
 - **Python.** `tests/` holds a pytest suite for the Python listings and their JSON, SQL and TOML fixtures. Run `python -m pytest` from this folder. Listings that drive Word, COM, PDFium or ffmpeg are tested against recording fakes, so none of those programs starts. Counter-example listings have tests named `test_counterexample_*` that show the failure the chapter describes.
 - `ch11/git_exec.py` produces Table 11-1: it checks which ordinary Git commands start a program named in a repository's configuration. It works only in temporary folders. Run it with `python ch11/git_exec.py`; its result can change with the Git version.
@@ -89,21 +89,20 @@ Last full run, 25 December 2026, Windows 10 Pro: `python -m pytest` 233 passed.
 | 21. Design Multilingual Monospace Normalization and Glyph Width Engineering | 21-2 | A two-row alignment check | [`ch21/alignment_check.py`](ch21/alignment_check.py) | full |
 | 21. Design Multilingual Monospace Normalization and Glyph Width Engineering | 21-3 | Finding unmapped and missing letters in a generated PDF | [`ch21/audit_pdf_font.py`](ch21/audit_pdf_font.py) | full |
 | 22. Design Production MCP (Model Context Protocol) and Tool Virtualization | 22-1 | A tool definition that claims to be read-only | [`ch22/readonly_hint_tool.json`](ch22/readonly_hint_tool.json) | full |
-| 23. Design Multimodal Foundations and Programmatic Code-to-Video Pipelines | 23-1 | Starting FFmpeg to read raw RGB24 frames from a pipe | [`ch23/ffmpeg_pipe_muxer.py`](ch23/ffmpeg_pipe_muxer.py) | full |
-| 25. Design a Hexagonal Architecture for AI Runtimes | 25-1 | The neutral `Message` with its opaque `provider_raw` field | [`ch25/message.py`](ch25/message.py) | full |
-| 25. Design a Hexagonal Architecture for AI Runtimes | 25-2 | The `ModelClient` port with an Anthropic and an Ollama adapter, a skeleton without the mapping helpers | [`ch25/model_port.py`](ch25/model_port.py) | full |
-| 25. Design a Hexagonal Architecture for AI Runtimes | 25-3 | `config/models.toml` with one entry per model alias | [`ch25/models.toml`](ch25/models.toml) | full |
-| 26. Design Frontier API Prompt Caching and Thinking-Block Handling | 26-1 | Request layout with three cache breakpoints (tools, system, last turn); tool schemas and other required fields are omitted | [`ch26/request_structure.json`](ch26/request_structure.json) | full |
-| 26. Design Frontier API Prompt Caching and Thinking-Block Handling | 26-2 | A thinking block with its signature field | [`ch26/thinking_block.json`](ch26/thinking_block.json) | full |
-| 26. Design Frontier API Prompt Caching and Thinking-Block Handling | 26-3 | Counter-example, stripping thinking blocks from the history | [`ch26/strip_thinking_bug.py`](ch26/strip_thinking_bug.py) | full |
-| 27. Design High-Performance Multi-Agent Topologies and Orchestration | 27-1 | Dispatching a read-only research subagent and accepting only checked findings | [`ch27/ephemeral_subagent.py`](ch27/ephemeral_subagent.py) | full |
-| 27. Design High-Performance Multi-Agent Topologies and Orchestration | 27-2 | SQLite schema for DAG task state and dependencies | [`ch27/dag_state.sql`](ch27/dag_state.sql) | full |
-| 30. Design Distilled LLM Classifiers and Logprob Confidence Scoring | 30-1 | Single-forward-pass logprob classifier for a two-class decision | [`ch30/logprob_classifier.py`](ch30/logprob_classifier.py) | full |
-| 33. Design Test-Time Compute Scaling and Verifier-Guided Tree Search | 33-2 | Mapping task type to thinking effort | [`ch33/budget_manager.py`](ch33/budget_manager.py) | full |
-| 38. Design Autonomous Agent Evals and Sandboxed Ground-Truth Verification | 38-3 | Task runner that grades by verifier exit code | [`ch38/sandboxed_eval_runner.py`](ch38/sandboxed_eval_runner.py) | excerpt |
-| 39. Design Desktop Memory Forensics, Shared Working Sets, and Sub-500ms Concurrency | 39-1 | Double requestAnimationFrame latch that reports when the first token is painted | [`ch39/index.html`](ch39/index.html) | full |
-| 40. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 40-1 | The unified task runner (tasks.ps1) | [`ch40/tasks.ps1`](ch40/tasks.ps1) | full |
-| 40. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 40-2 | Automated signing with signtool.exe | [`ch40/sign_release.ps1`](ch40/sign_release.ps1) | full |
-| 40. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 40-3 | Update manifest carrying the package signature (placeholder URL and signature) | [`ch40/update_manifest.json`](ch40/update_manifest.json) | full |
-| 40. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 40-4 | License allow list for cargo-deny | [`ch40/cargo-deny.toml`](ch40/cargo-deny.toml) | full |
-| 43. Design AI FinOps Cost Circuit Breakers and Token Rate Limiters | 43-2 | Atomic Redis Lua script for a dual token bucket (requests and tokens) | [`ch43/dual_token_bucket.lua`](ch43/dual_token_bucket.lua) | full |
+| 23. Design a Hexagonal Architecture for AI Runtimes | 23-1 | The neutral `Message` with its opaque `provider_raw` field | [`ch23/message.py`](ch23/message.py) | full |
+| 23. Design a Hexagonal Architecture for AI Runtimes | 23-2 | The `ModelClient` port with an Anthropic and an Ollama adapter, a skeleton without the mapping helpers | [`ch23/model_port.py`](ch23/model_port.py) | full |
+| 23. Design a Hexagonal Architecture for AI Runtimes | 23-3 | `config/models.toml` with one entry per model alias | [`ch23/models.toml`](ch23/models.toml) | full |
+| 24. Design Frontier API Prompt Caching and Thinking-Block Handling | 24-1 | Request layout with three cache breakpoints (tools, system, last turn); tool schemas and other required fields are omitted | [`ch24/request_structure.json`](ch24/request_structure.json) | full |
+| 24. Design Frontier API Prompt Caching and Thinking-Block Handling | 24-2 | A thinking block with its signature field | [`ch24/thinking_block.json`](ch24/thinking_block.json) | full |
+| 24. Design Frontier API Prompt Caching and Thinking-Block Handling | 24-3 | Counter-example, stripping thinking blocks from the history | [`ch24/strip_thinking_bug.py`](ch24/strip_thinking_bug.py) | full |
+| 25. Design High-Performance Multi-Agent Topologies and Orchestration | 25-1 | Dispatching a read-only research subagent and accepting only checked findings | [`ch25/ephemeral_subagent.py`](ch25/ephemeral_subagent.py) | full |
+| 25. Design High-Performance Multi-Agent Topologies and Orchestration | 25-2 | SQLite schema for DAG task state and dependencies | [`ch25/dag_state.sql`](ch25/dag_state.sql) | full |
+| 28. Design Distilled LLM Classifiers and Logprob Confidence Scoring | 28-1 | Single-forward-pass logprob classifier for a two-class decision | [`ch28/logprob_classifier.py`](ch28/logprob_classifier.py) | full |
+| 29. Design Test-Time Compute Scaling and Verifier-Guided Tree Search | 29-2 | Mapping task type to thinking effort | [`ch29/budget_manager.py`](ch29/budget_manager.py) | full |
+| 31. Design Autonomous Agent Evals and Sandboxed Ground-Truth Verification | 31-3 | Task runner that grades by verifier exit code | [`ch31/sandboxed_eval_runner.py`](ch31/sandboxed_eval_runner.py) | excerpt |
+| 32. Design Desktop Memory Forensics, Shared Working Sets, and Sub-500ms Concurrency | 32-1 | Double requestAnimationFrame latch that reports when the first token is painted | [`ch32/index.html`](ch32/index.html) | full |
+| 33. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 33-1 | The unified task runner (tasks.ps1) | [`ch33/tasks.ps1`](ch33/tasks.ps1) | full |
+| 33. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 33-2 | Automated signing with signtool.exe | [`ch33/sign_release.ps1`](ch33/sign_release.ps1) | full |
+| 33. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 33-3 | Update manifest carrying the package signature (placeholder URL and signature) | [`ch33/update_manifest.json`](ch33/update_manifest.json) | full |
+| 33. Design the Enterprise Deployment Matrix and Production Monorepo Blueprint | 33-4 | License allow list for cargo-deny | [`ch33/cargo-deny.toml`](ch33/cargo-deny.toml) | full |
+| 35. Design AI FinOps Cost Circuit Breakers and Token Rate Limiters | 35-2 | Atomic Redis Lua script for a dual token bucket (requests and tokens) | [`ch35/dual_token_bucket.lua`](ch35/dual_token_bucket.lua) | full |
