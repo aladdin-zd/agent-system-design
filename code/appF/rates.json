@@ -1,0 +1,9 @@
+{
+ "usd_per_million_tokens": {
+  "input": 0.5,
+  "cache_write": 0.625,
+  "cache_read": 0.05,
+  "output": 2.5
+ },
+ "note": "The rates the broker metered with in this run; the metered cost is an upper bound on the real charge."
+}

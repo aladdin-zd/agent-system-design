@@ -1,0 +1,5 @@
+{
+  "version": "2.1.0",
+  "url": "https://releases.example.com/v2.1.0.msi",
+  "signature": "<base64 Ed25519 signature placeholder>"
+}

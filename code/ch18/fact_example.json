@@ -1,0 +1,6 @@
+{
+  "category": "config",
+  "key": "PaymentGateway.webhook_secret_env",
+  "value": "PAYMENT_SECRET_KEY",
+  "provenance": "commit_9a12e, task_401"
+}

@@ -1,0 +1,10 @@
+{
+  "request_id": "req_8819",
+  "status": "completed",
+  "exit_code": 0,
+  "stdout_snippet": "Tests: 18 passed, 18 total\nSnapshots: 0\nTime: 2.14s",
+  "stderr_snippet": "",
+  "duration_ms": 2340,
+  "peak_memory_mb": 142,
+  "files_mutated": []
+}

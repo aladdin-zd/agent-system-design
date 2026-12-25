@@ -1,0 +1,6 @@
+{
+  "status": "error",
+  "error_type": "AMBIGUOUS_TARGET",
+  "message": "Target string appeared 3 times in file. Please include more surrounding context to create a unique target.",
+  "occurrences_at_lines": [42, 118, 204]
+}

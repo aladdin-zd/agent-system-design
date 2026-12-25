@@ -1,0 +1,9 @@
+{
+  "task_id": "task_982",
+  "tool_name": "run_command",
+  "arguments": {
+    "command": "pytest tests/test_auth.py",
+    "timeout_ms": 30000
+  },
+  "workspace_root": "C:/projects/backend"
+}

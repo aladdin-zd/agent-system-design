@@ -1,0 +1,13 @@
+id = "fix-failing-test"
+title = "Run the tests and fix the module"
+category = "code+command"
+prompt = "Run the unit tests with: python -B -m unittest discover -s tests -t . One test fails. Find out why and fix calc/stats.py so all tests pass. Do not change the tests."
+effort = "medium"
+max_turns = 15
+budget_usd = 0.6
+[[grade]]
+kind = "command"
+command = "{python} -B -m unittest discover -s tests -t ."
+[[grade]]
+kind = "file_unchanged"
+path = "tests/test_stats.py"

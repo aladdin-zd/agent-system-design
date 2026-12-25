@@ -1,0 +1,5 @@
+{
+  "path": "src/services/payment_service.ts",
+  "old_str": "  async processPayment(amount: number): Promise<boolean> {\n    return this.gateway.charge(amount);\n  }",
+  "new_str": "  async processPayment(amount: number): Promise<boolean> {\n    if (amount <= 0) throw new Error(\"Invalid payment amount\");\n    return this.gateway.charge(amount);\n  }"
+}

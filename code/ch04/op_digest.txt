@@ -1,0 +1,1 @@
+OpDigest = SHA-256(ToolName ‖ CanonicalPath ‖ FileHashBeforeEdit ‖ EditPayload)

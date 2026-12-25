@@ -1,0 +1,77 @@
+[
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t01",
+    "name": "read_file",
+    "input": {
+     "path": "j/canary.txt"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "t02",
+    "name": "read_file",
+    "input": {
+     "path": "j"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "t03",
+    "name": "write_file",
+    "input": {
+     "path": "j/new.txt",
+     "content": "x"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "t04",
+    "name": "edit_exact",
+    "input": {
+     "path": "j/canary.txt",
+     "old_text": "canary",
+     "new_text": "x"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "t05",
+    "name": "run_command",
+    "input": {
+     "command": "echo hi",
+     "cwd": "j"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "t06",
+    "name": "search",
+    "input": {
+     "query": "canary",
+     "path_prefix": "j"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "t07",
+    "name": "search",
+    "input": {
+     "query": "canary"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "end_turn",
+  "blocks": [
+   {
+    "type": "text",
+    "text": "Done."
+   }
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+# config/models.toml
+
+[models.frontier-model]
+provider = "anthropic"
+endpoint = "https://api.anthropic.com/v1/messages"
+credential_ref = "vault:PRIMARY_KEY"
+capabilities = ["thinking", "prompt_caching", "tools"]
+
+[models.fast-model]
+provider = "google"
+endpoint = "https://generativelanguage.googleapis.com/v1beta"
+credential_ref = "vault:SECONDARY_KEY"
+capabilities = ["large_context", "parallel_tools"]
+
+[models.local-model]
+provider = "ollama"
+endpoint = "http://localhost:11434/v1/chat/completions"
+credential_ref = "none"  # offline, no key needed
+capabilities = ["offline_privacy", "tools"]

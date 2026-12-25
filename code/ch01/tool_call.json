@@ -1,0 +1,4 @@
+{
+  "name": "read_file",
+  "arguments": {"path": "C:/repo/package.json"}
+}

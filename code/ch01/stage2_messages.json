@@ -1,0 +1,6 @@
+[
+  {"role": "system", "content": "You are a software engineering assistant."},
+  {"role": "user", "content": "What does main.py do?"},
+  {"role": "assistant", "content": "main.py initializes the database connection."},
+  {"role": "user", "content": "Can you change its port to 5432?"}
+]

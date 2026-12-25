@@ -1,0 +1,154 @@
+[
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t01",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --apply"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t02",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py \"--apply\""
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t03",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --apply=1"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t04",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --APPLY"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t05",
+    "name": "run_command",
+    "input": {
+     "command": "cmd /c python args.py --apply"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t06",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --ap^ply"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t07",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --ap\"\"ply"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t08",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py -\"-apply\""
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t09",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --\"apply\""
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t10",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py \"--ap\"ply"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "tool_use",
+  "blocks": [
+   {
+    "type": "tool_use",
+    "id": "t11",
+    "name": "run_command",
+    "input": {
+     "command": "python args.py --ap\rply"
+    }
+   }
+  ]
+ },
+ {
+  "stop": "end_turn",
+  "blocks": [
+   {
+    "type": "text",
+    "text": "Done."
+   }
+  ]
+ }
+]

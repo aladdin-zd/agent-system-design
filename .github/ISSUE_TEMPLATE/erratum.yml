@@ -1,0 +1,37 @@
+name: Erratum
+description: Report a mistake in the book
+title: "Erratum: Chapter <N>, <section, table or listing>"
+labels: ["erratum"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter or appendix
+      placeholder: "Chapter 6"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Section, table, figure or listing
+      placeholder: "Table 6-2, row 4"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: The text as printed
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What it should say, and why
+      description: A source, a test or a command output helps us confirm it quickly.
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: Edition or PDF date
+      placeholder: "First edition, December 2026"

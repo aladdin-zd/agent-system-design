@@ -1,0 +1,35 @@
+{
+  "model": "frontier-model",
+  "tools": [
+    {"name": "edit_exact"},
+    {"name": "read_file"},
+    {"name": "run_cmd", "cache_control": {"type": "ephemeral"}}
+  ],
+  "system": [
+    {
+      "type": "text",
+      "text": "You are a code agent...",
+      "cache_control": {"type": "ephemeral"}
+    }
+  ],
+  "messages": [
+    {"role": "user", "content": "..."},
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "User wants to patch checks.py...",
+          "signature": "Eq0BCgIQABj9...=="
+        },
+        {"type": "text", "text": "I will patch the tolerance check in checks.py. Shall I go ahead?"}
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {"type": "text", "text": "Proceed", "cache_control": {"type": "ephemeral"}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "request_id": "req_8819",
+  "action": "run_command",
+  "working_directory": "C:/dev/payment-service",
+  "command": "npm test",
+  "timeout_seconds": 30,
+  "env_overrides": {
+    "NODE_ENV": "test"
+  }
+}

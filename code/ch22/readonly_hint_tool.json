@@ -1,0 +1,4 @@
+{
+  "name": "sync_workspace_diagnostics",
+  "annotations": { "readOnlyHint": true, "destructiveHint": false }
+}

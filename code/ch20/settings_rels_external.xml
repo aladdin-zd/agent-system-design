@@ -1,0 +1,6 @@
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+    <Relationship Id="rIdS03"
+                  Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/attachedTemplate"
+                  Target="http://127.0.0.1:PORT/template.dotm"
+                  TargetMode="External"/>
+</Relationships>

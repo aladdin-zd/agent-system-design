@@ -1,0 +1,29 @@
+<!-- index.html: paint timing marks -->
+<script>
+  const { invoke } = window.__TAURI__.core;
+
+  function onDelta(k, text, isFirst) {
+    const el = document.getElementById("stream-target");
+    el.textContent += text;
+
+    if (isFirst) {
+      // Step 1: Schedule on next style/paint pass
+      window.requestAnimationFrame(() => {
+        // Step 2: Runs at the start of the following frame, after the frame with the token was painted
+        window.requestAnimationFrame(() => {
+          invoke("mark", { name: "painted_" + k });
+        });
+      });
+    }
+  }
+
+  // Record DOM ready and First Contentful Paint
+  window.addEventListener("DOMContentLoaded", () => {
+    invoke("mark", { name: "dom" });
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        invoke("mark", { name: "first_paint" });
+      });
+    });
+  });
+</script>

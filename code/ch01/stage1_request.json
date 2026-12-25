@@ -1,0 +1,4 @@
+{
+  "model": "frontier-model",
+  "messages": [{"role": "user", "content": "How do I calculate compound interest?"}]
+}
